@@ -11,12 +11,12 @@ public class MainController {
     @GetMapping("/")
     public String link() {
         return "연결 성공";
+
     }
     @GetMapping("/plus/{number1}/{number2}")
     public String test2(@PathVariable int number1, @PathVariable int number2) {
         int number = number1 + number2;
         return "덧셈 결과는 = "+ number;
-
     }
 
 }
